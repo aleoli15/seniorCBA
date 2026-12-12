@@ -1,6 +1,6 @@
 // Estadística Senior CBA — funcionamiento sin conexión
-var CACHE = "senior-cba-v10";
-var FILES = ["./", "index.html", "sync.js", "manifest.webmanifest", "qrcode.js", "icons/cba-192.png", "icons/cba-512.png", "icons/cba-touch-180.png"];
+var CACHE = "senior-cba-v11";
+var FILES = ["./", "index.html", "sync.js", "manifest.webmanifest", "qrcode.js", "ao15.svg", "icons/cba-192.png", "icons/cba-512.png", "icons/cba-touch-180.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
